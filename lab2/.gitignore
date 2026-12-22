@@ -1,0 +1,6 @@
+﻿build/
+build-coverage/
+cmake-build-*/
+*.gcda
+*.gcno
+*.gcov

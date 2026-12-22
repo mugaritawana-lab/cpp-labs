@@ -1,0 +1,8 @@
+build/
+build-*/
+.vscode/
+.idea/
+*.gcda
+*.gcno
+*.gcov
+coverage*
